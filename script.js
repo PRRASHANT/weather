@@ -56,3 +56,5 @@ document.addEventListener("DOMContentLoaded", () => {
     errorMessage.classList.add("hidden");
   }
 });
+
+// Project comp[leted]
